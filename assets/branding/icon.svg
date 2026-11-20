@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MAGOO glasses and observability icon">
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#00f5e7"/><stop offset="1" stop-color="#147aff"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#05dff4"/><stop offset="1" stop-color="#123ed7"/></linearGradient></defs>
+<circle cx="256" cy="255" r="232" fill="#03122a" stroke="#0874d8" stroke-width="7"/>
+<path d="M197 92 L211 53 L239 53 L250 80 L270 80 L282 53 L308 53 L322 92 L345 99 L364 78 L385 94 L375 118 L389 142 L415 141 L421 171 L399 184" fill="none" stroke="url(#metal)" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 146 Q256 102 307 146 M225 169 Q256 145 287 169" fill="none" stroke="#01dce6" stroke-width="13" stroke-linecap="round"/><circle cx="256" cy="190" r="9" fill="#01e5dc"/>
+<path d="M256 214 C236 198 225 198 207 204 C170 187 107 185 64 203 Q43 213 50 252 L55 295 Q58 334 97 352 Q145 374 194 351 Q226 334 228 295 L231 266 Q256 244 281 266 L284 295 Q288 335 319 351 Q370 373 419 352 Q454 336 458 295 L463 252 Q469 214 448 204 C409 185 346 186 307 204 C288 198 276 199 256 214 Z" fill="#04152d" stroke="url(#glass)" stroke-width="23" stroke-linejoin="round"/>
+<path d="M78 235 L194 235 M79 270 L170 270 M80 304 L141 304" stroke="#25b6f6" stroke-width="8" opacity=".7" stroke-linecap="round"/>
+<path d="M316 302 L345 272 L373 288 L406 250" fill="none" stroke="#00dded" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M315 328 V313 M346 328 V303 M377 328 V290 M408 328 V277" stroke="#167aff" stroke-width="13" stroke-linecap="round"/>
+<path d="M182 408 L256 439 L330 408 M194 428 L256 454 L318 428" fill="none" stroke="#07b7ed" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
