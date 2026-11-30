@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="MAGOO — Magnifying AI Gazing Observable Oracle">
-<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fbffff"/><stop offset="1" stop-color="#84e8fa"/></linearGradient></defs><rect width="900" height="270" rx="36" fill="#041027"/><g transform="translate(40 47) scale(.32)">
-<path d="M256 214 C236 198 225 198 207 204 C170 187 107 185 64 203 Q43 213 50 252 L55 295 Q58 334 97 352 Q145 374 194 351 Q226 334 228 295 L231 266 Q256 244 281 266 L284 295 Q288 335 319 351 Q370 373 419 352 Q454 336 458 295 L463 252 Q469 214 448 204 C409 185 346 186 307 204 C288 198 276 199 256 214 Z" fill="none" stroke="#00e9e8" stroke-width="26" stroke-linejoin="round"/>
-<path d="M205 150 Q256 107 307 150 M224 178 Q256 153 288 178" fill="none" stroke="#02d9fa" stroke-width="16" stroke-linecap="round"/></g>
-<text x="250" y="139" font-family="DejaVu Sans,Arial,sans-serif" font-size="106" font-weight="bold" fill="url(#g)">MAGOO</text>
-<text x="254" y="187" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#ffffff">Magnifying AI Gazing Observable Oracle</text>
-<text x="254" y="225" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" letter-spacing="4" fill="#60dce9">OBSERVE · COMPARE · UNDERSTAND</text></svg>
