@@ -1,7 +1,7 @@
 # MAGOO
 
 <p align="center">
-  <img src="assets/branding/logo-1024.png" alt="MAGOO — Magnifying AI Gazing Observable Oracle" width="550" />
+  <img src="assets/branding/logo-1024.png" alt="MAGOO — Magnifying AI Gazing Observable Oracle" width="420" />
 </p>
 
 **Magnifying AI Gazing Observable Oracle**  
@@ -28,7 +28,7 @@ Existing research lives in the [Harness Engineering repository](https://github.c
 
 ## Branding
 
-The approved raster and derived image sizes are in [`assets/branding/`](assets/branding/). See the [branding notes](assets/branding/README.md) for the canonical artwork and the limitations of simplified SVG redraws.
+The approved canonical master (`assets/branding/magoo-approved-master.png`), Balanced website icons, and Tight 16–32px favicons are in [`assets/branding/`](assets/branding/). See the [branding notes](assets/branding/README.md) for the canonical asset inventory and usage boundaries.
 
 ## License
 
